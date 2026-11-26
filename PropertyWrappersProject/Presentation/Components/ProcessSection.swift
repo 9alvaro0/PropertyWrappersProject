@@ -30,6 +30,7 @@ struct ProcessSection: View {
                 }
             }
         }
+        .frame(maxWidth: .infinity)
         .padding()
         .background(tab.theme.backgroundColor)
         .cornerRadius(12)

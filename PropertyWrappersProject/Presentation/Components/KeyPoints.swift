@@ -21,6 +21,7 @@ struct KeyPoints: View {
                 }
             }
         }
+        .frame(maxWidth: .infinity, alignment: .leading)
         .padding()
         .background(tab.theme.cardBackground)
         .cornerRadius(16)
